@@ -1,7 +1,7 @@
 import type { Network, Project, Protocol, TokenData, TokenParams, ProjectData } from '$lib/types';
 import { EnsoClient } from '@ensofinance/sdk';
 
-const API_BASE_URL: string = 'https://api.enso.finance/api/v1';
+const API_BASE_URL: string = 'https://api.enso.build/api/v1';
 const AUTH_TOKEN: string = '56b3d1f4-5c59-4fc1-8998-16d001e277bc';
 
 const ensoClient = new EnsoClient({ baseURL: API_BASE_URL, apiKey: AUTH_TOKEN });
